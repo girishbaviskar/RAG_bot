@@ -1,5 +1,11 @@
 # App
 streamlit
+fastapi
+uvicorn
+python-multipart
+starlette
+itsdangerous
+orjson
 
 # LangChain & community modules
 langchain
